@@ -25,7 +25,7 @@ python main.py
 ## Project Structure
 
 ```
-Module-8-assignment/
+git-practice-nibir/
 |-- README.md
 |-- .gitignore
 |-- src/
