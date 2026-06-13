@@ -11,3 +11,12 @@ def subtract(a, b):
 def multiply(a, b):
     """Return the product of two numbers."""
     return a * b
+
+def divide(a, b):
+    """Return the quotient of two numbers.
+    Handles division by zero with a warning message.
+    """
+    if b == 0:
+        print("Error: Cannot divide by zero.")
+        return None
+    return a / b
