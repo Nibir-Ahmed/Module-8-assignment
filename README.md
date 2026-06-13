@@ -11,12 +11,33 @@ operations.
 
 ## How to Run
 
+Make sure you have Python 3 installed, then run:
+
+```bash
+cd src
+python main.py
 ```
-python src/main.py
-```
+
+## Features
+
+- Addition
+- Subtraction
+- Multiplication
+- Division with error handling
 
 ## Project Structure
 
-- `src/main.py` - Entry point of the program
-- `src/utils.py` - Utility functions (calculator operations)
-- `docs/project-description.md` - Detailed project description
+```
+git-practice-nibirahmed/
+|-- README.md
+|-- .gitignore
+|-- src/
+|   |-- main.py
+|   |-- utils.py
+|-- docs/
+    |-- project-description.md
+```
+
+## License
+
+This project is for educational purposes.
