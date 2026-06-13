@@ -1,19 +1,16 @@
 # Python Calculator Project
 
-**Author:** Md Nibir Ahmed
+Author: Md Nibir Ahmed
 
 ## About
 
-This is a simple Python project that demonstrates basic programming concepts
-including functions, error handling, and modular code organization. The project
-implements a command-line calculator with add, subtract, multiply and divide
-operations.
+A simple Python calculator project. It can do basic math operations
+like addition, subtraction, multiplication and division. Made this
+as part of learning Git and GitHub.
 
 ## How to Run
 
-Make sure you have Python 3 installed, then run:
-
-```bash
+```
 cd src
 python main.py
 ```
@@ -23,12 +20,12 @@ python main.py
 - Addition
 - Subtraction
 - Multiplication
-- Division with error handling
+- Division (handles divide by zero)
 
 ## Project Structure
 
 ```
-git-practice-nibirahmed/
+Module-8-assignment/
 |-- README.md
 |-- .gitignore
 |-- src/
@@ -37,7 +34,3 @@ git-practice-nibirahmed/
 |-- docs/
     |-- project-description.md
 ```
-
-## License
-
-This project is for educational purposes.
